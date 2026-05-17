@@ -26,6 +26,8 @@ if(${QT_VERSION_MAJOR} GREATER_EQUAL 6)
     qt_add_executable(TODOs_manager
         MANUAL_FINALIZATION
         ${PROJECT_SOURCES}
+        task.cpp
+        task.h
     )
 # Define target properties for Android with Qt 6 as:
 #    set_property(TARGET TODOs_manager APPEND PROPERTY QT_ANDROID_PACKAGE_SOURCE_DIR
