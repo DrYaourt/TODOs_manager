@@ -42,8 +42,8 @@ To prevent infinite recursive loops and performance drops during file loading, t
 ### Building via Command Line
 ``` Bash
 # Clone the repository
-git clone https://github.com/yourusername/quicktask.git
-cd quicktask
+git clone https://github.com/DrYaourt/TODOs_manager.git
+cd TODOs_manager
 
 # Create and enter build directory
 mkdir build && cd build
